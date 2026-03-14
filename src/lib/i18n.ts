@@ -24,6 +24,7 @@ const dictionaries = {
     },
     nav: {
       home: "Home",
+      about: "Over ons",
       contact: "Contact",
     },
     contact: {

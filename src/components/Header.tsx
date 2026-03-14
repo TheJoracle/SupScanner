@@ -38,6 +38,12 @@ export default function Header() {
             {t.nav.home}
           </Link>
           <Link
+            href="/over-ons"
+            className="text-sm font-medium uppercase tracking-wide text-neutral-400 transition-colors hover:text-orange-400"
+          >
+            {t.nav.about}
+          </Link>
+          <Link
             href="/contact"
             className="text-sm font-medium uppercase tracking-wide text-neutral-400 transition-colors hover:text-orange-400"
           >
